@@ -4,4 +4,5 @@
 * 1 lime £0.25
 * 1 tsp salt £0.10
 ## Instructions
-hello put them in the bin
+You need to peel them fiYou need to peel them fist
+
