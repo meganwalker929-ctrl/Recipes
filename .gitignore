@@ -1,2 +1,4 @@
-pictures/cake
+pictures/cake/
+*.png          
+!final.png
 
